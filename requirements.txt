@@ -9,5 +9,5 @@ uvicorn>=0.30
 PyJWT[crypto]>=2.15.0  # signed-JWT identity adapter
 scikit-learn>=1.5.0  # CLASSIFIER_PROVIDER=cascade (local model)
 anthropic>=2.3    # LLM_PROVIDER=anthropic (optional otherwise)
-pillow>=10.1  # evals/make_assets.py only
+pillow>=13.0.0  # evals/make_assets.py only
 playwright>=1.45  # demo/capture.py only (screenshots)
