@@ -17,7 +17,6 @@ policy outcome, ...) so dashboards and eval queries don't need to parse JSON.
 
 from datetime import datetime
 from decimal import Decimal
-from enum import StrEnum
 
 from sqlalchemy import (
     Boolean,
