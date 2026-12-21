@@ -36,16 +36,6 @@ from app.db.base import Base, JSONType, UTCDateTime, new_uuid, str_enum, utcnow
 
 
 from app.core.enums import (
-    Gender,
-    Width,
-    FitNote,
-    OrderStatus,
-    OrderItemStatus,
-    ReturnType,
-    ReturnStatus,
-    ReturnReason,
-    RefundStatus,
-    ActorType,
     IdentityStatus,
     SessionStatus,
     MessageRole,
@@ -64,7 +54,7 @@ from app.core.enums import (
     FeedbackRating,
     EvalTarget,
     EvalType,
-)  # noqa: F401  (re-exported from app.db.models)
+)
 
 
 # --- Sessions & transcript --------------------------------------------------
