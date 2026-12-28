@@ -5,7 +5,7 @@ from app.agent.config_loader import get_agent_config
 from app.agent.contracts import ClassifierOutput
 from app.agent.injection_guard import InjectionGuard
 from app.db.models import EscalationReason, PipelineStage, Turn, TurnOutcome
-from tests.agent_helpers import EMPTY_ENTITIES, classification, reply
+from tests.agent_helpers import classification
 from tests.test_agent import agent, chat, escalation_for, llm, stages  # noqa: F401  (shared fixtures/helpers)
 
 guard = InjectionGuard(get_agent_config().injection_guard)
